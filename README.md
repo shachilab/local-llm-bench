@@ -119,6 +119,7 @@ No dependencies. They check that every table and number in both READMEs matches 
 - The same numbers on our blog: https://shachiku-tech-lab.dev/en/bench
 - **agent-guard-lite**: a free hook that stops risky commands from AI coding agents (Cline, Claude Code). https://github.com/shachilab/agent-guard-lite
 - A book on setting up a local AI coding environment (in Japanese), on Zenn. https://zenn.dev/shacikku3/books/local-ai-coding
+- **Cline Rules & CLAUDE.md Templates** ($4): copy-paste rule files for Cline, CLAUDE.md templates, and a safe settings cheat sheet. https://shachilab.gumroad.com/l/templates-en
 
 ## License
 

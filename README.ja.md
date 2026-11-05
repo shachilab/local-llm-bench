@@ -105,6 +105,7 @@ node --test tests/*.test.mjs
 - 同じ数字をブログでも公開しています：https://shachiku-tech-lab.dev/bench
 - **agent-guard-lite**：AI コーディングエージェント（Cline・Claude Code）の危ないコマンドを止める無料のフック https://github.com/shachilab/agent-guard-lite
 - ローカルAIでコーディングする環境の作り方の本（Zenn） https://zenn.dev/shacikku3/books/local-ai-coding
+- **ローカルAIコーディングのテンプレ集**：Cline のルール・CLAUDE.md のひな形・安全な設定の早見表 https://shachilab.gumroad.com/l/templates-ja
 
 ## ライセンス
 
