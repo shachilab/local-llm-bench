@@ -6,6 +6,8 @@
 
 ![モデルごとの生成の速さ（GPU／CPU 8コア／CPU 4スレッド、tokens/秒）：gemma3:1b 216.9／61.7／62.2、llama3.2:3b 189.7／27.3／27.3、qwen3.5:2b 170.4／27.7／28.1、gemma3:4b 142／21.5／21.7、qwen3.5:4b 132.1／19.3／19.8、qwen3.5:9b 96.4／11.2／11、gemma4:12b-it-q8_0 40.5〜43.5／4.6／4.6](charts/speed-by-model.png)
 
+**追加（2026年12月）：** [Qwen4-35B-A3B を16GBのGPUで比べた結果：Ollama と Strata（英語）](qwen4-16gb.md)
+
 ## 測った PC
 
 | | |

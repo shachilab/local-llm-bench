@@ -6,6 +6,8 @@ This repo is a small, honest set of measurements from one machine. Every number 
 
 ![Generation speed by model, GPU vs CPU: gemma3:1b 216.9 / 61.7 / 62.2 tokens/s, llama3.2:3b 189.7 / 27.3 / 27.3, qwen3.5:2b 170.4 / 27.7 / 28.1, gemma3:4b 142 / 21.5 / 21.7, qwen3.5:4b 132.1 / 19.3 / 19.8, qwen3.5:9b 96.4 / 11.2 / 11, gemma4:12b-it-q8_0 40.5-43.5 / 4.6 / 4.6 (GPU / CPU 8 cores / CPU 4 threads)](charts/speed-by-model.png)
 
+**New (December 2026):** [Qwen4-35B-A3B on a 16GB GPU, Ollama vs Strata](qwen4-16gb.md)
+
 ## The machine
 
 | | |
